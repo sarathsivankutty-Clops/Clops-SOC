@@ -10,30 +10,30 @@ run. It does not mean zero. The two get conflated constantly and the
 difference matters: one is a fact about users, the other is a fact
 about our tooling.
 
-## Latest — 2026-12-01
+## Latest — 2027-01-01
 
 ### Reach
 
-- Stars: 8,663
-- Forks: 921
+- Stars: 10,103
+- Forks: 1,168
 - Unique visitors (14d): not measured
 - Unique cloners (14d): not measured
 
 ### Conversion
 
-- Contributors: 36
-- Release asset downloads (all time): 802
+- Contributors: 48
+- Release asset downloads (all time): 3,613
 
 ### Package downloads (last month)
 
 - npm `aisoc`: not measured
 - npm `@aisoc/mcp`: not measured
 - npm `@aisoc/sdk`: not measured
-- PyPI `aisoc-sandbox`: 2,163
-- PyPI `aisoc-cli`: 78
-- PyPI `aisoc-sdk`: 80
-- PyPI `aisoc-plugin-sdk`: 84
-- PyPI `aisoc-detections`: not measured
+- PyPI `aisoc-sandbox`: 2,339
+- PyPI `aisoc-cli`: 41
+- PyPI `aisoc-sdk`: 47
+- PyPI `aisoc-plugin-sdk`: 47
+- PyPI `aisoc-detections`: 39
 
 ### Why some values are missing
 
@@ -42,4 +42,10 @@ about our tooling.
 - npm aisoc: not published yet
 - npm @aisoc/mcp: not published yet
 - npm @aisoc/sdk: not published yet
-- pypi aisoc-detections: registry did not answer (HTTP 429)
+
+## History
+
+| Date | Stars | Unique cloners (14d) | Contributors | npm `aisoc` |
+| --- | --- | --- | --- | --- |
+| 2026-12-01 | 8,663 | not measured | 36 | not measured |
+| 2027-01-01 | 10,103 | not measured | 48 | not measured |
